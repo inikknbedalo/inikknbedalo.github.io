@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KKN 129 UIN Sunan Kalijaga - Dusun Bedalo</title>
+    
+    <!-- Tailwind CSS CDN --><script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome CDN --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    
+    <!-- Google Font: Inter --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Menggunakan font Inter sebagai default */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Efek scroll yang mulus */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    
+    <!-- Konfigurasi Tailwind --><script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb', // Biru (Blue 600)
+                        'primary-dark': '#1e40af', // Biru lebih tua (Blue 800)
+                        'primary-light': '#dbeafe', // Biru muda (Blue 100)
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 1. Header / Navigasi --><!-- Navigasi header telah dihapus sesuai permintaan --><!-- 2. Hero Section (Card Style) --><section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-b from-primary-light to-gray-50 p-6">
+        <div class="container mx-auto max-w-4xl bg-white rounded-xl shadow-2xl p-8 md:p-12 text-center border-b-4 border-primary-dark">
+            <div class="flex justify-center mb-6">
+                <i class="fas fa-handshake-angle text-7xl text-primary-dark"></i>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-primary-dark mb-3 leading-tight">
+                KKN 117 Kelompok 129
+            </h1>
+            <h2 class="text-2xl md:text-3xl font-semibold text-primary mb-6">
+                UIN Sunan Kalijaga Yogyakarta
+            </h2>
+            <p class="text-lg md:text-xl text-gray-700 max-w-3xl mx-auto mb-6">
+                Mengabdi di <span class="font-bold">Dusun Bedalo, Krambilsawit, Saptosari, Gunungkidul</span> dengan semangat <strong>"Digitalisasi Dusun"</strong>.
+            </p>
+            <p class="text-gray-600 text-lg mb-8">
+                <i class="fas fa-calendar-alt mr-2"></i>
+                Periode: Juli - Agustus 2025
+            </p>
+            <a href="#program" class="inline-flex items-center bg-primary text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-primary-dark transition duration-300 text-lg group">
+                <i class="fas fa-arrow-down mr-3 group-hover:animate-bounce"></i>
+                Jelajahi Program Kami
+            </a>
+        </div>
+    </section>
+
+    <!-- 3. Lokasi & Tema --><section id="lokasi" class="py-20 md:py-28 bg-white">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <i class="fas fa-map-marked-alt text-6xl text-primary mb-6"></i>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                Lokasi Pengabdian
+            </h2>
+            <p class="text-lg md:text-xl text-gray-700 mb-4">
+                Dusun Bedalo, Desa Krambilsawit, Kecamatan Saptosari, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta.
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. Program Kerja -->
+    </section>
+
+    <!-- 4. Program Kerja --><section id="program" class="py-20 md:py-28 bg-primary-light">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 text-center mb-16">
+                Program Kerja Unggulan
+            </h2>
+            
+            <!-- Grid untuk Program Kerja --><div id="program-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Kartu program akan dimasukkan oleh JavaScript --></div>
+        </div>
+    </section>
+
+    <!-- 5. Tim Kami --><section id="tim" class="py-20 md:py-28 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 text-center mb-16">
+                Tim KKN 129
+            </h2>
+            
+            <!-- Grid untuk Tim --><div id="team-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-8">
+                <!-- Kartu anggota tim akan dimasukkan oleh JavaScript --></div>
+        </div>
+    </section>
+
+    <!-- 6. Galeri Sederhana --><section id="galeri" class="py-20 md:py-28 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 text-center mb-16">
+                Galeri Kegiatan
+            </h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- Placeholder Gambar --><div class="w-full h-48 md:h-64 bg-white rounded-lg shadow-lg flex items-center justify-center text-gray-500 overflow-hidden">
+                    <img src="https://placehold.co/600x400/d1fae5/065f46?text=Kegiatan+1" alt="Foto Kegiatan 1" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <div class="w-full h-48 md:h-64 bg-white rounded-lg shadow-lg flex items-center justify-center text-gray-500 overflow-hidden">
+                    <img src="https://placehold.co/600x400/d1fae5/065f46?text=Kegiatan+2" alt="Foto Kegiatan 2" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <div class="w-full h-48 md:h-64 bg-white rounded-lg shadow-lg flex items-center justify-center text-gray-500 overflow-hidden">
+                    <img src="https://placehold.co/600x400/d1fae5/065f46?text=Kegiatan+3" alt="Foto Kegiatan 3" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+                <div class="w-full h-48 md:h-64 bg-white rounded-lg shadow-lg flex items-center justify-center text-gray-500 overflow-hidden">
+                    <img src="https://placehold.co/600x400/d1fae5/065f46?text=Kegiatan+4" alt="Foto Kegiatan 4" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Footer --><footer class="bg-primary-dark text-gray-200 py-16">
+        <div class="container mx-auto px-6 text-center">
+            <!-- Ikon Sosial Media --><div class="flex justify-center space-x-8 mb-6">
+                <a href="https://www.instagram.com/inikknbedalo/" target="_blank" class="text-gray-300 hover:text-white transition duration-300" aria-label="Instagram">
+                    <i class="fab fa-instagram fa-3x"></i>
+                </a>
+                <a href="#" target="_blank" class="text-gray-300 hover:text-white transition duration-300" aria-label="TikTok">
+                    <i class="fab fa-tiktok fa-3x"></i>
+                </a>
+            </div>
+            
+            <!-- Copyright --><p class="text-lg font-semibold mb-2">
+                &copy; 2025 - KKN 117 Kelompok 129
+            </p>
+            <p class="text-gray-400">
+                UIN Sunan Kalijaga Yogyakarta
+            </p>
+            <p class="text-gray-400 text-sm mt-1">
+                Dusun Bedalo, Krambilsawit, Saptosari, Gunungkidul
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- JavaScript untuk Injeksi Data dan Menu Mobile --><script>
+        document.addEventListener('DOMContentLoaded', function () {
+            
+            // --- Data Anggota Tim ---
+            const teamMembers = [
+                { "nama": "Alisya Putri Rahmadhiani", "instagramUrl": "https://www.instagram.com/alsyprr/", "prodi": "Perbankan Syari'ah" },
+                { "nama": "Ardiandi Deya Shidiq", "instagramUrl": "https://www.instagram.com/ardiandids/", "prodi": "Ilmu Hukum" },
+                { "nama": "Asyadu Rahman", "instagramUrl": "https://www.instagram.com/vladimirmanzz/", "prodi": "Psikologi" },
+                { "nama": "Atha Aulia Nur Syafitri", "instagramUrl": "https://www.instagram.com/aaaaaaattttttthhhhhhhaaaaaaa/", "prodi": "Pendidikan Agama Islam" },
+                { "nama": "Dika Izki Fadillah", "instagramUrl": "https://www.instagram.com/dilaizki04/", "prodi": "Komunikasi dan Penyiaran Islam" },
+                { "nama": "Embun Lahfah El Khalieqy", "instagramUrl": "https://www.instagram.com/embunlahfaah/", "prodi": "Ilmu Hukum" },
+                { "nama": "Hartini Berma Ningsi", "instagramUrl": "https://www.instagram.com/hartiniberma_/", "prodi": "Manajemen Pendidikan Islam" },
+                { "nama": "Meta Indiyasari", "instagramUrl": "https://www.instagram.com/mitaa_ta9/", "prodi": "Akuntansi Syari'ah" },
+                { "nama": "Muhammad Aditya", "instagramUrl": "https://www.instagram.com/myadtyaaa/", "prodi": "Perbankan Syari'ah" },
+                { "nama": "Titi Prihartati", "instagramUrl": "https://www.instagram.com/titip.17/", "prodi": "Matematika" }
+            ];
+
+            // --- Data Program Kerja ---
+            const programs = [
+                { "name": "TPA dan Mengaji", "icon": "fa-book-quran" },
+                { "name": "Pendampingan PAUD", "icon": "fa-child-reaching" },
+                { "name": "Celengan Ceria di Hari Anak", "icon": "fa-piggy-bank" },
+                { "name": "Bedalo Terang", "icon": "fa-lightbulb" },
+                { "name": "Gebyar Kemerdekaan", "icon": "fa-flag" },
+                { "name": "Bimbingan Belajar", "icon": "fa-book-open-reader" },
+                { "name": "Pelatihan Public Speaking", "icon": "fa-microphone-alt" },
+                { "name": "Posyandu", "icon": "fa-heart-pulse" },
+                { "name": "Semarak Sabtu Sehat", "icon": "fa-person-running" },
+                { "name": "Sosialisasi Pencegahan Stunting", "icon": "fa-apple-whole" },
+                { "name": "Partisipasi Kegiatan Budaya Lokal", "icon": "fa-masks-theater" },
+                { "name": "Sosialisasi Kebijakan Media Sosial", "icon": "fa-share-nodes" },
+                { "name": "Jum’at Bersih", "icon": "fa-broom" },
+                { "name": "Digitalisasi Dusun Bedalo", "icon": "fa-laptop-code" }
+            ];
+
+            // --- Wadah Grid ---
+            const teamGrid = document.getElementById('team-grid');
+            const programGrid = document.getElementById('program-grid');
+
+            // --- Injeksi Kartu Anggota Tim ---
+            teamMembers.forEach(member => {
+                const card = `
+                    <a href="${member.instagramUrl}" target="_blank" rel="noopener noreferrer" class="block bg-white rounded-xl shadow-lg p-6 text-center transform transition duration-300 hover:scale-105 hover:shadow-xl border border-gray-100 hover:outline hover:outline-2 hover:outline-primary hover:outline-offset-2 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+                        <div class="mb-4 text-8xl text-primary-light flex items-center justify-center">
+                           <i class="fas fa-user-circle text-primary opacity-50"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">${member.nama}</h3>
+                        <p class="text-sm text-gray-600 mb-4">${member.prodi}</p>
+                        <span class="text-primary" aria-label="Instagram ${member.nama}">
+                            <i class="fab fa-instagram fa-2x"></i>
+                        </span>
+                    </a>
+                `;
+                teamGrid.innerHTML += card;
+            });
+
+            // --- Injeksi Kartu Program Kerja ---
+            programs.forEach(program => {
+                const card = `
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex items-center space-x-5 transform transition duration-300 hover:shadow-xl hover:-translate-y-1 border border-gray-100 hover:outline hover:outline-2 hover:outline-primary hover:outline-offset-2">
+                        <div class="flex-shrink-0">
+                            <span class="inline-flex items-center justify-center h-16 w-16 rounded-full bg-primary-light">
+                                <i class="fas ${program.icon} text-3xl text-primary-dark"></i>
+                            </span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">${program.name}</h3>
+                        </div>
+                    </div>
+                `;
+                programGrid.innerHTML += card;
+            });
+
+            // Logika menu mobile dihapus karena navbar tidak ada
+        });
+    </script>
+
+</body>
+</html>
+
+
+
+
